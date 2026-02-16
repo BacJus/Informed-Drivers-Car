@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In-formed Drivers</title>
+</head>
+<body>
+    <header style="text-align: center;"> <!--Header-->
+        <img src="logo.png" alt="Logo" width="100" height="100">
+        <h1>Ideal Car</h1>
+    </header>
+
+    <form onsubmit="submit1(); return false;" method="get"> <!--Get request-->
+        <fieldset>
+            <legend>Primary Info</legend> <!--Legend-->
+            <label for="manufacturer" id="manufacturer"></label>
+            <select name="manufacturer" id="manufacturer">
+                <option value="toyota">Toyota</option>
+                <option value="ford">Ford</option>
+                <option value="mercedes">Mercedes</option>
+                <option value="ferrari">Ferrari</option>
+            </select>
+            <br>
+            <br>
+
+             <label for="color">Color:</label>     
+             <input type="color" name="color" id="color">
+             <br>
+            <br>
+
+             <label>Drive Options:</label>
+             <input type="checkbox" name="drive" value="4wd" id="4wd"> 4 Wheel Drive
+             <input type="checkbox" name="drive" value="awd" id="awd"> All Wheel Drive
+             <input type="checkbox" name="drive" value="fwd" id="fwd"> Front Wheel Drive
+             <input type="checkbox" name="drive" value="rwd" id="rwd"> Rear Wheel Drive
+            <br>
+            <br>
+
+            <label for="license">License:</label>     
+            <input type="text" name="license" id="license">
+            <br>
+            <br>
+
+            <label for="comments">Comments:</label>     
+            <textarea name="comments" id="comments" rows="4" cols="30"></textarea>
+            </fieldset>
+        <br>
+        <fieldset>
+            <legend>Additional Info</legend> <!--Legend-->
+
+            <label for="year">Year:</label>     
+            <input type="number" name="year" id="year">
+
+            <label for="fuel">Fuel Type:</label>     
+            <select name="fuel" id="fuel">
+                <option value="gasoline">Gasoline</option>
+                <option value="diesel">Diesel</option>
+            </select>
+        </fieldset>
+        <br>
+
+        <input type="submit" value="Submit"> <!--Submit button-->
+    </form>
+
+    <script>
+        function submit1(){
+            alert("Submitted!");
+        }
+    </script>
+</body>
+</html>
